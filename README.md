@@ -1,6 +1,6 @@
 # Scriptivox for Claude and ChatGPT
 
-Scriptivox turns recorded audio and video into accurate text: meetings, interviews, lectures, podcasts and videos, in 119 languages, with speaker labels and timestamps. This plugin connects your Scriptivox account to Claude or ChatGPT and adds six skills that turn transcripts into something useful.
+Scriptivox turns recorded audio and video into accurate text: meetings, interviews, lectures, podcasts and videos, in 119 languages, with speaker labels and timestamps. This plugin connects your Scriptivox account to Claude or ChatGPT and adds skills that transcribe any recording (speech to text) and turn transcripts into something useful.
 
 ## What you can do
 
@@ -21,6 +21,7 @@ Scriptivox turns recorded audio and video into accurate text: meetings, intervie
 
 | Skill | What it writes |
 | --- | --- |
+| `transcribe-recording` | The transcript of any recording (a file, an attachment or a link), with speakers and timestamps |
 | `meeting-minutes` | Summary, decisions, action items with owners and due dates, open questions |
 | `podcast-show-notes` | Title ideas, summary, chapters with timestamps, quotes, things mentioned |
 | `subtitles` | SRT/VTT subtitles, timing fixes, translation with the same timings |

@@ -11,8 +11,8 @@
     {
       "name": "scriptivox",
       "source": "./",
-      "version": "1.2.2",
-      "description": "Transcribe meetings, podcasts and videos with Scriptivox, then write minutes, show notes and subtitles from them."
+      "version": "1.2.3",
+      "description": "Transcribe audio and video with Scriptivox (speech to text): recordings, files and links, for meetings, interviews, podcasts and videos. Then write meeting notes, show notes and subtitles from them."
     }
   ]
 }

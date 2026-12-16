@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "scriptivox",
   "displayName": "Scriptivox",
-  "version": "1.2.2",
-  "description": "Transcribe meetings, interviews, podcasts and videos in 119 languages, then write minutes, show notes and subtitles from the transcripts.",
+  "version": "1.2.3",
+  "description": "Transcribe audio and video in 119 languages: speech to text for recordings, files and links, with speakers and timestamps. Turn meetings, interviews, podcasts and videos into meeting notes, show notes and subtitles.",
   "logo": "icon.png",
   "suggestedPrompts": [
     "Transcribe this recording and write meeting minutes with action items",
@@ -19,6 +19,10 @@
   "license": "MIT",
   "keywords": [
     "transcription",
+    "transcribe",
+    "audio",
+    "speech to text",
+    "meeting notes",
     "meetings",
     "podcast",
     "subtitles",
