@@ -1,6 +1,6 @@
-# Scriptivox for Claude and ChatGPT
+# Scriptivox for Claude
 
-Scriptivox turns recorded audio and video into accurate text: meetings, interviews, lectures, podcasts and videos, in 119 languages, with speaker labels and timestamps. This plugin connects your Scriptivox account to Claude or ChatGPT and adds skills that transcribe any recording (speech to text) and turn transcripts into something useful.
+Scriptivox turns recorded audio and video into accurate text: meetings, interviews, lectures, podcasts and videos, in 119 languages, with speaker labels and timestamps. This plugin connects your Scriptivox account to Claude and adds skills that transcribe any recording (speech to text) and turn transcripts into something useful.
 
 ## What you can do
 
@@ -28,17 +28,17 @@ Scriptivox turns recorded audio and video into accurate text: meetings, intervie
 | `interview-analysis` | Themes, quotes with timestamps, how answers compare across interviews |
 | `lecture-notes` | Study notes: outline, key terms, worked examples, review questions, each with timestamps |
 | `translated-captions` | Subtitles in another language, with every timestamp kept |
-| `upload-from-computer` | Nothing: it sends a recording from your computer to Scriptivox in Claude Code and other apps with a terminal |
+| `upload-from-computer` | Nothing: it sends a recording from your computer to Scriptivox (the upload box in Claude chat and Cowork) |
 
 In Claude Code, `/scriptivox:transcribe` and `/scriptivox:minutes` run the first steps for you.
 
 ## Account and billing
 
-You sign in to your own Scriptivox account when you connect it: in Claude, on the plugin's Connectors tab or in Settings → Connectors; in Claude Code, with `/mcp`. The sign-in page asks what the connection uses: your Scriptivox plan (the same minutes and limits as the website; it cannot buy a plan, add credit or create API keys) or your API credits, and how much it may do. You can see, change and disconnect the connection at https://www.scriptivox.com/account/connections.
+You sign in to your own Scriptivox account when you connect it: in Claude, on the plugin's Connectors tab or in Settings → Connectors; in Claude Code, from its MCP server list. The sign-in page asks what the connection uses: your Scriptivox plan (the same minutes and limits as the website; it cannot buy a plan, add credit or create API keys) or your API credits, and how much it may do. You can see, change and disconnect the connection at https://www.scriptivox.com/account/connections.
 
 ## What it connects to and what it sends
 
-The plugin has one connection: the Scriptivox server at `https://platform.scriptivox.com/mcp`. In Claude chat, Cowork and ChatGPT it runs no code on your computer. In Claude Code (or another app with a terminal), to send a file from your computer the `upload-from-computer` skill has the assistant run one `curl` command, written out in that skill, that uploads that file over HTTPS to Scriptivox's file storage (on a plan connection, `cloud.scriptivox.com`), at a one-time address the Scriptivox server gives for that file. The server supplies only that address. Nothing is installed and nothing else runs. Links you ask it to transcribe, files you upload in the chat, and meeting links you send a bot to go to Scriptivox for transcription. Transcript text comes back to the chat so the assistant can work with it, so the chat app's own data policy applies to it as well. Scriptivox's handling of your data is described in its privacy policy (below).
+The plugin has one connection: the Scriptivox server at platform.scriptivox.com. It runs no code on your computer and installs nothing. Files you upload in the chat, links you ask it to transcribe, and meeting links you send a bot to go to Scriptivox for transcription. Transcript text comes back to the chat so the assistant can work with it, so the chat app's own data policy applies to it as well. Scriptivox's handling of your data is described in its privacy policy (below).
 
 Meeting bots join calls as a visible participant named after Scriptivox. Tell the other people on the call that it is being recorded.
 
@@ -48,9 +48,7 @@ https://www.scriptivox.com/privacypolicy
 
 ## Install
 
-- **Claude (claude.ai, desktop, Cowork):** add Scriptivox from the connector and plugin directory.
-- **Claude Code:** `/plugin marketplace add SparkleOfficial/scriptivox-plugin`, then `/plugin install scriptivox@scriptivox`.
-- **ChatGPT:** add Scriptivox from the plugin directory.
+Add Scriptivox from Claude's plugin directory, in Claude (claude.ai, desktop, Cowork) or in Claude Code.
 
 ## Support
 
