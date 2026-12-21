@@ -1,0 +1,27 @@
+{
+  "name": "scriptivox",
+  "displayName": "Scriptivox",
+  "version": "1.2.3",
+  "description": "Transcribe audio and video with Scriptivox (speech to text): recordings, files and links, for meetings, interviews, podcasts and videos. Then write meeting notes, show notes, interview and lecture notes, and subtitles in any language from them. Adds the Scriptivox connector and eight skills.",
+  "author": {
+    "name": "Scriptivox",
+    "email": "support@scriptivox.com",
+    "url": "https://www.scriptivox.com"
+  },
+  "homepage": "https://www.scriptivox.com/docs/mcp",
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://www.scriptivox.com/docs/mcp",
+  "supportUrl": "https://www.scriptivox.com/contact",
+  "privacyPolicyUrl": "https://www.scriptivox.com/privacypolicy",
+  "termsOfServiceUrl": "https://www.scriptivox.com/termsofuse",
+  "repository": "https://github.com/SparkleOfficial/scriptivox-plugin",
+  "license": "MIT",
+  "keywords": [
+    "transcription",
+    "audio",
+    "meetings",
+    "podcast",
+    "subtitles",
+    "speech-to-text"
+  ]
+}
