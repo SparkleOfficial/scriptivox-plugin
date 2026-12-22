@@ -14,8 +14,8 @@ Pick the route that matches what the person has (pass `language` when they said 
 - **A link** (Google Drive, Dropbox, OneDrive, SharePoint, an Apple Podcasts episode, a social-media post, a direct link to an audio or video file, or any other link): call `transcribe_url`. For a link Scriptivox cannot take, its answer says what works instead (usually the recording as a file): follow it.
 - **A file attached in the chat** (ChatGPT): call `transcribe_file` with that file.
 - **A file attached in Claude chat**: call `upload_file` at once with the file's name as `file_name`; the box asks the person to pick that file. Do not use `upload_link` or your code sandbox for it.
-- **A file on this computer, and you can run terminal commands** (Claude Code, Codex, Cursor, Antigravity): send it with the `upload-from-computer` skill; that skill starts the transcription once the file is in.
-- **A file on their device, in a chat app**: call `upload_file`. An upload box appears in the chat; nothing uploads until they pick the file there.
+- **A file on their computer, in a Claude chat or Cowork, in ChatGPT or in the Antigravity app** (they show Scriptivox's upload box): call `upload_file` first, even when you can run commands, and tell them which file to pick. An upload box appears in the chat; nothing uploads until they pick the file there.
+- **A file on this computer, in Claude Code, Antigravity's terminals and Remote Agents or another terminal (Codex, Cursor), or when the box does not appear**: send it with the `upload-from-computer` skill; that skill starts the transcription once the file is in.
 
 ## Read it
 

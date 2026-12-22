@@ -2,6 +2,8 @@
 
 Scriptivox turns recorded audio and video into accurate text: meetings, interviews, lectures, podcasts and videos, in 119 languages, with speaker labels and timestamps. This plugin connects your Scriptivox account to Claude and adds skills that transcribe any recording (speech to text) and turn transcripts into something useful.
 
+**Try it without a recording of your own:** ask "Transcribe this sample meeting and show who said what: https://www.scriptivox.com/samples/weekly-product-sync.mp3". It is a 54-second meeting between two people, and it counts as one transcription on your plan, like any link.
+
 ## What you can do
 
 - **Transcribe a link** from Google Drive, Dropbox, OneDrive, SharePoint (including Teams recordings shared with "Anyone with the link"), TikTok, Instagram, Facebook, X or Snapchat, or a direct link to an audio or video file on any public website.
