@@ -2,6 +2,8 @@
 
 Scriptivox turns recorded audio and video into accurate text: meetings, interviews, lectures, podcasts and videos, in 119 languages, with speaker labels and timestamps. This plugin connects your Scriptivox account to Claude or ChatGPT and adds skills that transcribe any recording (speech to text) and turn transcripts into something useful.
 
+**Try it without a recording of your own:** ask "Transcribe this sample meeting and show who said what: https://www.scriptivox.com/samples/weekly-product-sync.mp3". It is a 54-second meeting between two people. In Antigravity it is free and its transcript comes back at once; in other apps it counts as one transcription on your plan, like any link.
+
 ## What you can do
 
 - **Transcribe a link** from Google Drive, Dropbox, OneDrive, SharePoint (including Teams recordings shared with "Anyone with the link"), TikTok, Instagram, Facebook, X or Snapchat, or a direct link to an audio or video file on any public website.
@@ -49,7 +51,7 @@ https://www.scriptivox.com/privacypolicy
 ## Install
 
 - **Claude (claude.ai, desktop, Cowork):** add Scriptivox from the connector and plugin directory.
-- **Claude Code:** `/plugin marketplace add SparkleOfficial/scriptivox-plugin`, then `/plugin install scriptivox@scriptivox`.
+- **Claude Code:** add Scriptivox from Claude's plugin directory. Or add it from this repository: `/plugin marketplace add SparkleOfficial/scriptivox-plugin`, then `/plugin install scriptivox@scriptivox`.
 - **ChatGPT:** add Scriptivox from the plugin directory.
 
 ## Support

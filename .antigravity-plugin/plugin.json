@@ -2,12 +2,12 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "scriptivox",
   "displayName": "Scriptivox",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "Transcribe audio and video in 119 languages: speech to text for recordings, files and links, with speakers and timestamps. Turn meetings, interviews, podcasts and videos into meeting notes, show notes and subtitles.",
   "logo": "icon.png",
   "suggestedPrompts": [
+    "Transcribe this sample meeting and show who said what: https://www.scriptivox.com/samples/weekly-product-sync.mp3",
     "Transcribe this recording and write meeting minutes with action items",
-    "Turn my latest podcast episode into show notes with chapters",
     "Create SRT subtitles from my most recent transcript"
   ],
   "author": {

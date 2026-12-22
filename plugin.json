@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "scriptivox",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "Transcribe audio and video with Scriptivox (speech to text): recordings, files and links, for meetings, interviews, podcasts and videos. Then write meeting notes, show notes and subtitles from them.",
   "author": {
     "name": "Scriptivox",

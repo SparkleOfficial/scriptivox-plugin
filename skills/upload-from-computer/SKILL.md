@@ -1,11 +1,13 @@
 ---
 name: upload-from-computer
-description: Send an audio or video file from this computer to Scriptivox and start its transcription, in an app that can run terminal commands (Claude Code, Codex, Cursor). Use when someone gives the path of a recording on their computer. In Claude chat, Cowork and ChatGPT, use the upload box (upload_file) instead.
+description: Send an audio or video file from this computer to Scriptivox with one terminal command, then start its transcription. Only where no upload box shows (Claude Code, Antigravity's terminals and Remote Agents, another terminal such as Codex or Cursor) or when the box did not appear. In a Claude chat or Cowork, in ChatGPT and in the Antigravity app, call upload_file first instead, even for a file named by its path.
 ---
 
 # Send a file from this computer to Scriptivox
 
-The hosted Scriptivox connection cannot read this computer's files, so the file goes up with one `curl` command, written out below, to a one-time address Scriptivox gives for it. Only in an app that can run terminal commands. In Claude chat, for a file attached to the message, call `upload_file` at once with the file's name as `file_name`; where you cannot run commands at all, call `upload_file` to show the upload box.
+**Upload box first where it shows.** In a Claude chat or Cowork, in ChatGPT and in the Antigravity app (its agent chat, not a terminal), call `upload_file` first, even when you can run commands, and tell the person which file to pick in the box; in Claude chat, pass the attached file's name as `file_name`. Use this skill there only if the box does not appear. Use it at once in Claude Code, Antigravity's terminals and Remote Agents, another terminal (Codex, Cursor), or where Scriptivox's instructions say no upload box shows here.
+
+The hosted Scriptivox connection cannot read this computer's files, so the file goes up with one `curl` command, written out below, to a one-time address Scriptivox gives for it.
 
 ## 1. Ask for an upload address
 
